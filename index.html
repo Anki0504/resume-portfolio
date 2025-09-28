@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ankitha G N — Resume Portfolio</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <img src="assets/profile.jpg" alt="Ankitha G N" class="profile-img" onerror="this.style.display='none'"/>
+      </div>
+      <div class="hero-right">
+        <h1>ANKITHA G. N.</h1>
+        <p class="subtitle">B.Tech Computer Science • Frontend & Algorithm Enthusiast</p>
+        <p class="meta">Bengaluru • +91 73386 64116 • <a href="mailto:ankitha.g@cmr.edu.in">ankitha.g@cmr.edu.in</a></p>
+        <p class="meta">LinkedIn: <a href="https://www.linkedin.com/in/ankitha-g-n-5a60242a4" target="_blank">ankitha-g-n</a> • GitHub: <a href="https://github.com/Anki0504" target="_blank">Anki0504</a></p>
+
+        <div class="cta-row">
+          <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+          <a class="btn btn-outline" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="topnav">
+    <div class="container nav-inner">
+      <div class="brand">Ankitha</div>
+      <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        Analytical Computer Science student with strong foundations in Python, Java, and Web technologies.
+        Skilled at building responsive web applications and optimizing algorithms through internships and projects.
+      </p>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Web Development Intern — Place Mantra</h3>
+        <p class="muted">Feb 2025 – Apr 2025</p>
+        <ul>
+          <li>Built and deployed responsive pages using HTML, CSS, JavaScript; improved UI consistency across devices.</li>
+          <li>Worked with Git and improved layout performance.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>C++ Intern — KaaShiv InfoTech</h3>
+        <p class="muted">Sep 2023</p>
+        <ul>
+          <li>Designed and debugged algorithms using C++, DSA, OOP; improved mock assessment pass rates.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Front-End Utility Tool (Apr 2025)</h3>
+        <p>Form validation and real-time arithmetic features using DOM manipulation and responsive design.</p>
+        <p class="muted">Tech: HTML, CSS, JavaScript, Git</p>
+      </div>
+
+      <div class="project">
+        <h3>Interpretable AI Model with ELI5 (Mar 2025)</h3>
+        <p>Built interpretable ML models and visualization for business insights.</p>
+        <p class="muted">Tech: Python, Scikit-learn, Pandas</p>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>CMR University</strong> — B.Tech in Computer Science (2022 - Present) • CGPA: 8.97</li>
+        <li><strong>Sir M.V. PU College</strong> — Pre-University (2022) • 75%</li>
+        <li><strong>Jnana Bodhini School</strong> — SSLC (2020) • 97.6%</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skill">
+        <div class="skill-title">HTML / CSS / JavaScript</div>
+        <div class="skill-bar" data-percent="90"><div class="skill-bar-fill"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-title">Python / ML</div>
+        <div class="skill-bar" data-percent="75"><div class="skill-bar-fill"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-title">C++ / DSA</div>
+        <div class="skill-bar" data-percent="70"><div class="skill-bar-fill"></div></div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Industrial Training (Place Mantra) — Apr 2025</li>
+        <li>Career Essentials in Software Dev (Microsoft & LinkedIn) — Mar 2025</li>
+        <li>Data Mining and Machine Learning (Udemy) — Sep 2024</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:ankitha.g@cmr.edu.in">ankitha.g@cmr.edu.in</a></p>
+
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="email" placeholder="Your email" required />
+        <textarea id="message" placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ankitha G. N. • <a href="assets/resume.pdf" target="_blank">Download PDF</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
